@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useMemo, Suspense } from 'react';
+import React, { useState, useMemo, useEffect, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import { products } from '@/lib/data';
 import { ProductCard } from '@/components/shop/ProductCard';
@@ -13,6 +13,11 @@ function ShopContent() {
     const categoryParam = searchParams.get('category');
 
     const [selectedCategory, setSelectedCategory] = useState<string | null>(categoryParam);
+
+    // Sync state with URL changes (e.g., when clicking footer links)
+    useEffect(() => {
+        setSelectedCategory(categoryParam);
+    }, [categoryParam]);
 
     const handleSelectCategory = (category: string | null) => {
         setSelectedCategory(category);

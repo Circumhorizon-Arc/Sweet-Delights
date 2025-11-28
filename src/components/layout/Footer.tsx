@@ -39,13 +39,13 @@ export function Footer() {
                         </ul>
                     </div>
 
-                    {/* Categories */}
                     <div>
                         <h4 className="font-semibold mb-4 text-bakery-pink">Categories</h4>
                         <ul className="space-y-2 text-sm text-bakery-beige/80">
                             <li><Link href="/shop?category=cakes" className="hover:text-white transition-colors">Cakes</Link></li>
                             <li><Link href="/shop?category=cupcakes" className="hover:text-white transition-colors">Cupcakes</Link></li>
                             <li><Link href="/shop?category=pastries" className="hover:text-white transition-colors">Pastries</Link></li>
+                            <li><Link href="/shop?category=bread" className="hover:text-white transition-colors">Bread</Link></li>
                             <li><Link href="/shop?category=cookies" className="hover:text-white transition-colors">Cookies</Link></li>
                         </ul>
                     </div>

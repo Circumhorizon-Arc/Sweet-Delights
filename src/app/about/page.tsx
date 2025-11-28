@@ -21,7 +21,7 @@ export default function AboutPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
                     <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-lg">
                         <img
-                            src="https://images.unsplash.com/photo-1556910103-1c02745a30bf?q=80&w=1000&auto=format&fit=crop"
+                            src="/images/Baking in progress.jpg"
                             alt="Baking in progress"
                             className="w-full h-full object-cover"
                         />
@@ -48,9 +48,9 @@ export default function AboutPage() {
                     <h2 className="text-3xl font-bold text-bakery-brown mb-12 text-center">Meet the Team</h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {[
-                            { name: 'Elena Rodriguez', role: 'Head Baker', image: 'https://images.unsplash.com/photo-1583394293214-28ded15ee548?q=80&w=400&auto=format&fit=crop' },
+                            { name: 'Graham Rodriguez', role: 'Head Baker', image: 'https://images.unsplash.com/photo-1583394293214-28ded15ee548?q=80&w=400&auto=format&fit=crop' },
                             { name: 'Marc Dubois', role: 'Pastry Chef', image: 'https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?q=80&w=400&auto=format&fit=crop' },
-                            { name: 'Sarah Jenkins', role: 'Cake Decorator', image: 'https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?q=80&w=400&auto=format&fit=crop' },
+                            { name: 'Liam Jenkins', role: 'Cake Decorator', image: 'https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?q=80&w=400&auto=format&fit=crop' },
                         ].map((member) => (
                             <div key={member.name} className="text-center">
                                 <div className="w-48 h-48 mx-auto rounded-full overflow-hidden mb-6 border-4 border-bakery-beige">
